@@ -1,0 +1,26 @@
+return {
+    LrSdkVersion = 13.0,
+    LrSdkMinimumVersion = 6.0,
+    LrToolkitIdentifier = 'com.louismugler.prismfx',
+    LrPluginName = 'Analogue Atelier Demo — Film, Light & Frames',
+    VERSION = { major = 0, minor = 17, revision = 0, build = 5 },
+    LrLibraryMenuItems = {
+        { title = 'Edit with Analogue Atelier…', file = 'Edit.lua' },
+        { title = 'Re-edit with Analogue Atelier…', file = 'Reedit.lua' },
+        { title = 'Batch Process with Analogue Atelier…', file = 'Batch.lua' },
+        { title = 'Finish Selected Photos…', file = 'Finish.lua' },
+        { title = 'Show Analogue Atelier Photos', file = 'ShowResults.lua' },
+        { title = 'Pause Current Batch', file = 'Pause.lua' },
+        { title = 'Resume Unfinished Work…', file = 'Resume.lua' },
+        { title = 'Analogue Atelier Demo', file = 'Demo.lua' },
+    },
+    LrExportMenuItems = {
+        { title = 'Edit with Analogue Atelier…', file = 'Edit.lua' },
+        { title = 'Re-edit with Analogue Atelier…', file = 'Reedit.lua' },
+        { title = 'Batch Process with Analogue Atelier…', file = 'Batch.lua' },
+        { title = 'Finish Selected Photos…', file = 'Finish.lua' },
+        { title = 'Show Analogue Atelier Photos', file = 'ShowResults.lua' },
+        { title = 'Pause Current Batch', file = 'Pause.lua' },
+        { title = 'Resume Unfinished Work…', file = 'Resume.lua' },
+    },
+}
